@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="85mm" height="55mm" viewBox="0 0 850 550">
+  <rect width="850" height="550" fill="#0B2A4A"/>
+  <g transform="translate(425,200)" text-anchor="middle">
+    <text y="0" font-size="64" fill="#FFFFFF" font-family="Arial" font-weight="bold">
+      A-CONSTRUCTION
+    </text>
+    <text y="55" font-size="28" fill="#D0D6DC" font-family="Arial">
+      Bygget med præcision
+    </text>
+  </g>
+  <text x="425" y="420" text-anchor="middle" font-size="20" fill="#C5CCD3" font-family="Arial" font-style="italic">
+    Kvalitet, pålidelighed og godt håndværk i hver eneste detalje.
+  </text>
+</svg>
